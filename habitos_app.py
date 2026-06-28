@@ -739,9 +739,9 @@ def main(page: ft.Page):
 #
 # ft.run inicia a aplicação Flet.
 # view=ft.AppView.WEB_BROWSER abre a aplicação no navegador.
-# port=8550 define a porta local usada pelo servidor do Flet.
+# port=7860 define a porta local usada pelo servidor do Flet.
 # Remova os parâmetros "view" e "port" para executar como 
 # uma aplicação desktop
 # ----------------------------------------------------------
 if __name__ == "__main__":
-    ft.run(main, view=ft.AppView.WEB_BROWSER, port=8550)
+    ft.run(main, view=ft.AppView.WEB_BROWSER, port=7860)
